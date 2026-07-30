@@ -1,0 +1,7 @@
+# SupportSignal
+
+> Browser-local deterministic English feedback classifier. No backend, external AI, integrations, or team synchronization.
+
+- Product: https://supportsignal.netlify.app/
+- Source: https://github.com/0x0shephard/supportSignal
+- Claims: use only behavior observable in the product or documented source.
