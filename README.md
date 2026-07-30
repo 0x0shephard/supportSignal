@@ -34,3 +34,10 @@ npm run build
 ```
 
 Publish `dist/` to Netlify. The included `public/_redirects` file preserves client-side routes.
+
+## Product and launch
+
+Browser-local deterministic English feedback classifier. No backend, external AI, integrations, or team synchronization.
+
+- Live product: [https://supportsignal.netlify.app/](https://supportsignal.netlify.app/)
+- Product claims in launch material must match observed behavior.
